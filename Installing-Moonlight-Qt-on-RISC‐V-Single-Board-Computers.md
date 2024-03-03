@@ -39,6 +39,12 @@ For best performance, run Moonlight directly from a console/TTY. If you are curr
 
 ### VisionFive 2
 
+**Recommendations**
+
+When using the [Debian image provided by StarFive](https://rvspace.org/en/project/VisionFive2_Debian_User_Guide) don't install their patched QT package as it does not work with moonlight-qt right now.
+Update your sources.list to: `deb https://snapshot.debian.org/archive/debian-ports/20230724T141507Z/ unstable main` to get latest packages. Do not accept changes to your u-boot version if prompted.
+For troubleshooting refer to [this](http://forum.rvspace.org/t/visionfive-2-debian-image-released/994/95) post on the rvspace forum.
+
 **Initial Setup**
 
 First, you will need to add your local user account to the `video` and `input` groups in order for Moonlight to be able to directly open video devices and read input devices, then logoff or reboot for the changes to take effect. You can do so using the following commands
